@@ -39,7 +39,7 @@ struct DSU_tree{
     }
 
     int fd(int x){
-        while(fa[x]!=x){x=fa[x]=fa[fa[x]]};
+        while(fa[x]!=x){x=fa[x]=fa[fa[x]];}
         return x;
     }
 
@@ -79,21 +79,33 @@ vector<vector<Query>>query;
 vector<bool>vis;
 vector<int>S,pref,ans;
 
-inline void dfs(int u,int fa){
-    for(const pair<int,int> &e:adjL[u]){
-        int v=e.first,w=e.second;
-        if(v==fa){continue;}
-        int delta=(w&1)?1:-1;
-        pref[v]=pref[u]+delta+(w==1?S[v]:0);
-        dfs(v,u);
-        dsu.un_lca(v,u);
-    }
+inline void dfs(){
+    vector<int>parent(N+1,0),it(N+1,0);
+    vector<int>st;
+    st.reserve(N);
+    st.push_back(1);
 
-    vis[u]=true;
-    for(const Query &q:query[u]){
-        if(vis[q.v]){
-            int lca=dsu.get_LCA(q.v);
-            ans[q.idx]=pref[u]+pref[q.v]-2*pref[lca]+S[lca];
+    while(!st.empty()){
+        int u=st.back();
+        if(it[u]<adjL[u].size()){
+            int v=adjL[u][it[u]].first;
+            int w=adjL[u][it[u]].second;
+            ++it[u];
+            if(v==parent[u]){continue;}
+            parent[v]=u;
+            int delta=(w&1)?1:-1;
+            pref[v]=pref[u]+delta+(w==1?S[v]:0);
+            st.push_back(v);
+        }else{
+            st.pop_back();
+            vis[u]=true;
+            for(const Query &q:query[u]){
+                if(vis[q.v]){
+                    int lca=dsu.get_LCA(q.v);
+                    ans[q.idx]=pref[u]+pref[q.v]-2*pref[lca]+S[lca];
+                }
+            }
+            if(parent[u]){dsu.un_lca(u,parent[u]);}
         }
     }
 }
@@ -130,7 +142,7 @@ signed main(){
         //reset dsu, run tarjan
         dsu.init(N);
         pref[1]=S[1];
-        dfs(1,0);
+        dfs();
 
         for(int i=0;i<Q;++i){
             write(ans[i]);
