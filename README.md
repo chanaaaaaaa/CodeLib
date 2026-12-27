@@ -69,6 +69,19 @@ file_name:
 
 在 repo 根目錄執行 `python3 count_solved.py`，會列出各個 Online Judge 與比賽的解出題數與未解題數。同一題的多份程式只算一題，檔名含 `(Unsolved)` 的不算解出。
 
+## 同步索引
+
+新增題解後，在 repo 根目錄執行：
+
+```bash
+python3 sync_index.py --dry-run
+python3 sync_index.py
+```
+
+腳本會找出 [INDEX.md](INDEX.md) 尚未收錄的 `.cpp` 與 `.py`，依資料夾與題號插入表格，刪除這些新檔案同名的 `.exe`，然後 commit 並 push 到目前分支。既有列的結果、來源、日期與備註不會被改寫。檔名含 `(Unsolved)` 的新列，「結果」記為未解。`--dry-run` 只列出會做的事，`--no-push` 會 commit 但不 push。
+
+目前 `HPE CodeWars/2026/` 的 18 份題解還沒寫進 INDEX.md。第一次執行時會把它們補上。
+
 ## 編譯
 
 ```bash

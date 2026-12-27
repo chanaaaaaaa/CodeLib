@@ -114,6 +114,7 @@
 ## 4. 根目錄與其他
 
 - `README.md`：僅簡短說明，非 runbook。
+- `sync_index.py`：把 INDEX.md 尚未收錄的題解補進索引、刪除對應的 `.exe`，並 commit、push。先用 `python3 sync_index.py --dry-run` 確認清單。不要對真實 GitHub remote 做試驗性執行。
 - `huge.html`：大型 HTML；需要時用瀏覽器開啟驗證，無標準測試指令。
 
 ---
