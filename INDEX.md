@@ -9,6 +9,7 @@
 |---|---|---|---|---|
 | [C. Attention](<AtCoder/Beginner%20Contest%20098/C.%20Attention.cpp>) |  | day-47 | 2026-04-12 |  |
 
+
 ## AtCoder/Beginner Contest 159
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -19,6 +20,7 @@
 | [D. Banned K](<AtCoder/Beginner%20Contest%20159/D.%20Banned%20K.cpp>) | AC | day-214, contest | 2026-05-17 |  |
 | [E. Dividing Chocolate](<AtCoder/Beginner%20Contest%20159/E.%20Dividing%20Chocolate.cpp>) | AC | day-214, contest | 2026-05-17 |  |
 | [F. Knapsack for All Segments](<AtCoder/Beginner%20Contest%20159/F.%20Knapsack%20for%20All%20Segments.cpp>) | 賽後 AC | day-214, contest | 2026-05-17 |  |
+
 
 ## AtCoder/Beginner Contest 170
 
@@ -31,6 +33,7 @@
 | [E. Smart Infants](<AtCoder/Beginner%20Contest%20170/E.%20Smart%20Infants.cpp>) | AC | day-214, contest | 2026-05-17 |  |
 | [F. Pond Skater (Unsolved)](<AtCoder/Beginner%20Contest%20170/F.%20Pond%20Skater%20(Unsolved).cpp>) | 未解 | contest | 2026-05-17 |  |
 
+
 ## AtCoder/Beginner Contest 176
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -42,11 +45,13 @@
 | [E. Bomber](<AtCoder/Beginner%20Contest%20176/E.%20Bomber.cpp>) | AC | day-215, contest | 2026-05-17 |  |
 | [F. Brave CHAIN (Unsolved)](<AtCoder/Beginner%20Contest%20176/F.%20Brave%20CHAIN%20(Unsolved).cpp>) | 未解 | contest | 2026-05-18 | 空檔案 |
 
+
 ## AtCoder/Beginner Contest 208
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
 | [E. Digit Products](<AtCoder/Beginner%20Contest%20208/E.%20Digit%20Products.cpp>) |  | day-165 | 2026-04-12 |  |
+
 
 ## AtCoder/Beginner Contest 212
 
@@ -54,11 +59,20 @@
 |---|---|---|---|---|
 | [C. Min Difference](<AtCoder/Beginner%20Contest%20212/C.%20Min%20Difference.cpp>) |  | day-56 | 2026-04-12 |  |
 
+
+## AtCoder/Beginner Contest 267
+
+| 題目 | 結果 | 來源 | 最後更新 | 備註 |
+|---|---|---|---|---|
+| [F. Exactly K Steps](<AtCoder/Beginner%20Contest%20267/F.%20Exactly%20K%20Steps.cpp>) |  |  | 2026-12-27 |  |
+
+
 ## AtCoder/Beginner Contest 338
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
 | [D. Island Tour](<AtCoder/Beginner%20Contest%20338/D.%20Island%20Tour.cpp>) |  | day-233 | 2026-11-23 |  |
+
 
 ## AtCoder/Beginner Contest 341
 
@@ -72,6 +86,7 @@
 | [F. Breakdown](<AtCoder/Beginner%20Contest%20341/F.%20Breakdown.cpp>) | AC | day-216, contest | 2026-05-18 | 原檔名誤標為 abc170 |
 | [G. Highest Ratio](<AtCoder/Beginner%20Contest%20341/G.%20Highest%20Ratio.cpp>) | 賽後 AC | day-216, contest | 2026-05-18 |  |
 
+
 ## AtCoder/Beginner Contest 367
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -84,11 +99,13 @@
 | [F. Rearrange Query](<AtCoder/Beginner%20Contest%20367/F.%20Rearrange%20Query.cpp>) | 賽後 AC | contest | 2026-09-28 | 以另一個帳號參賽；內容與 AtCoder/Beginner Contest 476/F. Chebyshev Cafe、AtCoder/Beginner Contest 477/F. Count Cells in a Window 相同 |
 | [G. Sum of (XOR^K or 0) (Unsolved)](<AtCoder/Beginner%20Contest%20367/G.%20Sum%20of%20(XOR^K%20or%200)%20(Unsolved).cpp>) | 未解 | contest | 2026-09-28 | 以另一個帳號參賽；內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
 
+
 ## AtCoder/Beginner Contest 429
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
 | [D. On AtCoder Conference](<AtCoder/Beginner%20Contest%20429/D.%20On%20AtCoder%20Conference.cpp>) |  | day-49 | 2026-04-12 |  |
+
 
 ## AtCoder/Beginner Contest 444
 
@@ -100,6 +117,7 @@
 | [D. Many Repunit Sum](<AtCoder/Beginner%20Contest%20444/D.%20Many%20Repunit%20Sum.cpp>) |  | day-127 | 2026-04-12 |  |
 | [E. Sparse Range](<AtCoder/Beginner%20Contest%20444/E.%20Sparse%20Range.cpp>) |  | day-127 | 2026-04-12 |  |
 
+
 ## AtCoder/Beginner Contest 453
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -110,6 +128,7 @@
 | [D. Go Straight (Unsolved)](<AtCoder/Beginner%20Contest%20453/D.%20Go%20Straight%20(Unsolved).cpp>) | 未解 | contest | 2026-04-12 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 460/D. Repeatedly Repainting 相同 |
 | [E. Team Division](<AtCoder/Beginner%20Contest%20453/E.%20Team%20Division.cpp>) | AC | day-186, contest | 2026-04-14 | 內容與 AtCoder/Beginner Contest 460/E. x + y ≡ x + y、AtCoder/Beginner Contest 460/G. Vertex Flip Query 相同 |
 
+
 ## AtCoder/Beginner Contest 456
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -119,6 +138,7 @@
 | [C. Not Adjacent](<AtCoder/Beginner%20Contest%20456/C.%20Not%20Adjacent.cpp>) | AC | contest | 2026-09-18 |  |
 | [E. Endless Holidays (Unsolved)](<AtCoder/Beginner%20Contest%20456/E.%20Endless%20Holidays%20(Unsolved).cpp>) | 未解 | contest | 2026-09-18 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/E. Permute K times、AtCoder/Beginner Contest 477/E. Wheel Distance 相同 |
 | [G. Count Holidays (Unsolved)](<AtCoder/Beginner%20Contest%20456/G.%20Count%20Holidays%20(Unsolved).cpp>) | 未解 | contest | 2026-09-18 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
+
 
 ## AtCoder/Beginner Contest 457
 
@@ -132,6 +152,7 @@
 | [F. Second Gap (Unsolved)](<AtCoder/Beginner%20Contest%20457/F.%20Second%20Gap%20(Unsolved).cpp>) | 未解 | contest | 2026-05-17 |  |
 | [G. Catch All Apples](<AtCoder/Beginner%20Contest%20457/G.%20Catch%20All%20Apples.cpp>) | AC | day-215, contest | 2026-05-17 |  |
 
+
 ## AtCoder/Beginner Contest 458
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -143,6 +164,7 @@
 | [E. Count 123 (Unsolved)](<AtCoder/Beginner%20Contest%20458/E.%20Count%20123%20(Unsolved).cpp>) | 未解 | contest | 2026-09-18 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 459/E. Select from Subtrees、AtCoder/Beginner Contest 461/E. E-liter、AtCoder/Beginner Contest 462/E. Alternating Costs 相同 |
 | [G. Children Yearn for the Evil Kindergarten (Unsolved)](<AtCoder/Beginner%20Contest%20458/G.%20Children%20Yearn%20for%20the%20Evil%20Kindergarten%20(Unsolved).cpp>) | 未解 | contest | 2026-09-18 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
 
+
 ## AtCoder/Beginner Contest 459
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -153,6 +175,7 @@
 | [D. Adjacent Distinct String](<AtCoder/Beginner%20Contest%20459/D.%20Adjacent%20Distinct%20String.cpp>) | AC | contest | 2026-09-18 |  |
 | [E. Select from Subtrees (Unsolved)](<AtCoder/Beginner%20Contest%20459/E.%20Select%20from%20Subtrees%20(Unsolved).cpp>) | 未解 | contest | 2026-09-16 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 458/E. Count 123、AtCoder/Beginner Contest 461/E. E-liter、AtCoder/Beginner Contest 462/E. Alternating Costs 相同 |
 | [G. Golf 2 (Unsolved)](<AtCoder/Beginner%20Contest%20459/G.%20Golf%202%20(Unsolved).cpp>) | 未解 | contest | 2026-09-16 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
+
 
 ## AtCoder/Beginner Contest 460
 
@@ -166,6 +189,7 @@
 | [F. Farthest Pair Query](<AtCoder/Beginner%20Contest%20460/F.%20Farthest%20Pair%20Query.cpp>) | AC | day-217, contest | 2026-06-07 |  |
 | [G. Vertex Flip Query (Unsolved)](<AtCoder/Beginner%20Contest%20460/G.%20Vertex%20Flip%20Query%20(Unsolved).cpp>) | 未解 | contest | 2026-06-07 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 453/E. Team Division、AtCoder/Beginner Contest 460/E. x + y ≡ x + y 相同 |
 
+
 ## AtCoder/Beginner Contest 461
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -176,6 +200,7 @@
 | [D. Count Subgrid Sum = K](<AtCoder/Beginner%20Contest%20461/D.%20Count%20Subgrid%20Sum%20=%20K.cpp>) | AC | contest | 2026-09-04 |  |
 | [E. E-liter (Unsolved)](<AtCoder/Beginner%20Contest%20461/E.%20E-liter%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 458/E. Count 123、AtCoder/Beginner Contest 459/E. Select from Subtrees、AtCoder/Beginner Contest 462/E. Alternating Costs 相同 |
 | [G. Graph Problem 2026 (Unsolved)](<AtCoder/Beginner%20Contest%20461/G.%20Graph%20Problem%202026%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
+
 
 ## AtCoder/Beginner Contest 462
 
@@ -188,6 +213,7 @@
 | [E. Alternating Costs](<AtCoder/Beginner%20Contest%20462/E.%20Alternating%20Costs.cpp>) | AC | contest | 2026-09-04 | 內容與 AtCoder/Beginner Contest 458/E. Count 123、AtCoder/Beginner Contest 459/E. Select from Subtrees、AtCoder/Beginner Contest 461/E. E-liter 相同 |
 | [G. Completely Wrong (Unsolved)](<AtCoder/Beginner%20Contest%20462/G.%20Completely%20Wrong%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
 
+
 ## AtCoder/Beginner Contest 463
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -199,6 +225,7 @@
 | [E. Roads and Gates](<AtCoder/Beginner%20Contest%20463/E.%20Roads%20and%20Gates.cpp>) | AC | contest | 2026-09-04 |  |
 | [G. Random Walk Distance (Unsolved)](<AtCoder/Beginner%20Contest%20463/G.%20Random%20Walk%20Distance%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
 
+
 ## AtCoder/Beginner Contest 464
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -207,6 +234,7 @@
 | [B. Crop](<AtCoder/Beginner%20Contest%20464/B.%20Crop.cpp>) | AC | contest | 2026-09-04 |  |
 | [C. Plumage Palette](<AtCoder/Beginner%20Contest%20464/C.%20Plumage%20Palette.cpp>) | AC | contest | 2026-09-04 |  |
 | [D. Celester](<AtCoder/Beginner%20Contest%20464/D.%20Celester.cpp>) | AC | contest | 2026-09-04 |  |
+
 
 ## AtCoder/Beginner Contest 465
 
@@ -220,6 +248,7 @@
 | [F. Sjeltzer？ (Unsolved)](<AtCoder/Beginner%20Contest%20465/F.%20Sjeltzer？%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 466/F. Many Mod Calculation、AtCoder/Beginner Contest 469/F. GCD Maximum Spanning Tree 相同 |
 | [G. Sum of Mex of Mod of Linear (Unsolved)](<AtCoder/Beginner%20Contest%20465/G.%20Sum%20of%20Mex%20of%20Mod%20of%20Linear%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 466/G. Segment Sum Constraints、AtCoder/Beginner Contest 469/D. The Big Two、AtCoder/Beginner Contest 469/G. K-nacci Operations 相同 |
 
+
 ## AtCoder/Beginner Contest 466
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -231,6 +260,7 @@
 | [E. Range Flip](<AtCoder/Beginner%20Contest%20466/E.%20Range%20Flip.cpp>) | 賽後 AC | contest | 2026-09-04 |  |
 | [F. Many Mod Calculation (Unsolved)](<AtCoder/Beginner%20Contest%20466/F.%20Many%20Mod%20Calculation%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 465/F. Sjeltzer？、AtCoder/Beginner Contest 469/F. GCD Maximum Spanning Tree 相同 |
 | [G. Segment Sum Constraints (Unsolved)](<AtCoder/Beginner%20Contest%20466/G.%20Segment%20Sum%20Constraints%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 465/G. Sum of Mex of Mod of Linear、AtCoder/Beginner Contest 469/D. The Big Two、AtCoder/Beginner Contest 469/G. K-nacci Operations 相同 |
+
 
 ## AtCoder/Beginner Contest 467
 
@@ -244,6 +274,7 @@
 | [F. Email Scheduling Optimization (Unsolved)](<AtCoder/Beginner%20Contest%20467/F.%20Email%20Scheduling%20Optimization%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 468/F. Chmax 相同 |
 | [G. Many Sweets Problem (Unsolved)](<AtCoder/Beginner%20Contest%20467/G.%20Many%20Sweets%20Problem%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 468/G. Restricted Permutation 相同 |
 
+
 ## AtCoder/Beginner Contest 468
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -255,6 +286,7 @@
 | [E. Sum of Average (Unsolved)](<AtCoder/Beginner%20Contest%20468/E.%20Sum%20of%20Average%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 467/C. Adjacent Sums (easy)、AtCoder/Beginner Contest 467/E. Adjacent Sums (hard) 相同 |
 | [F. Chmax (Unsolved)](<AtCoder/Beginner%20Contest%20468/F.%20Chmax%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 467/F. Email Scheduling Optimization 相同 |
 | [G. Restricted Permutation (Unsolved)](<AtCoder/Beginner%20Contest%20468/G.%20Restricted%20Permutation%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 467/G. Many Sweets Problem 相同 |
+
 
 ## AtCoder/Beginner Contest 469
 
@@ -268,6 +300,7 @@
 | [F. GCD Maximum Spanning Tree (Unsolved)](<AtCoder/Beginner%20Contest%20469/F.%20GCD%20Maximum%20Spanning%20Tree%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 465/F. Sjeltzer？、AtCoder/Beginner Contest 466/F. Many Mod Calculation 相同 |
 | [G. K-nacci Operations (Unsolved)](<AtCoder/Beginner%20Contest%20469/G.%20K-nacci%20Operations%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 465/G. Sum of Mex of Mod of Linear、AtCoder/Beginner Contest 466/G. Segment Sum Constraints、AtCoder/Beginner Contest 469/D. The Big Two 相同 |
 
+
 ## AtCoder/Beginner Contest 476
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -279,6 +312,7 @@
 | [E. Min-Max Swap](<AtCoder/Beginner%20Contest%20476/E.%20Min-Max%20Swap.cpp>) | AC | contest | 2026-09-28 |  |
 | [F. Chebyshev Cafe (Unsolved)](<AtCoder/Beginner%20Contest%20476/F.%20Chebyshev%20Cafe%20(Unsolved).cpp>) | 未解 | contest | 2026-09-28 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/F. Rearrange Query、AtCoder/Beginner Contest 477/F. Count Cells in a Window 相同 |
 | [G. Increasing Popcount (Unsolved)](<AtCoder/Beginner%20Contest%20476/G.%20Increasing%20Popcount%20(Unsolved).cpp>) | 未解 | contest | 2026-09-28 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
+
 
 ## AtCoder/Beginner Contest 477
 
@@ -292,6 +326,7 @@
 | [F. Count Cells in a Window (Unsolved)](<AtCoder/Beginner%20Contest%20477/F.%20Count%20Cells%20in%20a%20Window%20(Unsolved).cpp>) | 未解 | contest | 2026-09-28 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/F. Rearrange Query、AtCoder/Beginner Contest 476/F. Chebyshev Cafe 相同 |
 | [G. Frequency Query on Tree (Unsolved)](<AtCoder/Beginner%20Contest%20477/G.%20Frequency%20Query%20on%20Tree%20(Unsolved).cpp>) | 未解 | contest | 2026-09-28 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
 
+
 ## AtCoder/Beginner Contest 481
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -303,6 +338,7 @@
 | [E. Most Brilliant Starry Sky](<AtCoder/Beginner%20Contest%20481/E.%20Most%20Brilliant%20Starry%20Sky.cpp>) | AC | contest | 2026-11-08 | 內容與 AtCoder/Beginner Contest 483/E. Typo Pairs 相同 |
 | [F. Evil Shortest Path](<AtCoder/Beginner%20Contest%20481/F.%20Evil%20Shortest%20Path.cpp>) | AC | contest | 2026-11-08 |  |
 | [G. Half-Baked (Unsolved)](<AtCoder/Beginner%20Contest%20481/G.%20Half-Baked%20(Unsolved).cpp>) | 未解 | contest | 2026-11-08 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 483/G. Qualification、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
+
 
 ## AtCoder/Beginner Contest 483
 
@@ -316,6 +352,7 @@
 | [F. Sum of Mod of Linear](<AtCoder/Beginner%20Contest%20483/F.%20Sum%20of%20Mod%20of%20Linear.cpp>) | AC | contest | 2026-11-08 |  |
 | [G. Qualification (Unsolved)](<AtCoder/Beginner%20Contest%20483/G.%20Qualification%20(Unsolved).cpp>) | 未解 | contest | 2026-11-08 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 484/G. Wildcard Construction 相同 |
 
+
 ## AtCoder/Beginner Contest 484
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -327,6 +364,7 @@
 | [E. Subsegment Sum Finder](<AtCoder/Beginner%20Contest%20484/E.%20Subsegment%20Sum%20Finder.cpp>) | AC | contest | 2026-11-21 |  |
 | [F. Make them monochrome](<AtCoder/Beginner%20Contest%20484/F.%20Make%20them%20monochrome.cpp>) | AC | contest | 2026-11-21 |  |
 | [G. Wildcard Construction (Unsolved)](<AtCoder/Beginner%20Contest%20484/G.%20Wildcard%20Construction%20(Unsolved).cpp>) | 未解 | contest | 2026-11-21 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 367/G. Sum of (XOR^K or 0)、AtCoder/Beginner Contest 456/G. Count Holidays、AtCoder/Beginner Contest 458/G. Children Yearn for the Evil Kindergarten、AtCoder/Beginner Contest 459/G. Golf 2、AtCoder/Beginner Contest 461/G. Graph Problem 2026、AtCoder/Beginner Contest 462/G. Completely Wrong、AtCoder/Beginner Contest 463/G. Random Walk Distance、AtCoder/Beginner Contest 476/G. Increasing Popcount、AtCoder/Beginner Contest 477/G. Frequency Query on Tree、AtCoder/Beginner Contest 481/G. Half-Baked、AtCoder/Beginner Contest 483/G. Qualification 相同 |
+
 
 ## AtCoder/Beginner Contest 485
 
@@ -340,6 +378,7 @@
 | [F. Big Bridge](<AtCoder/Beginner%20Contest%20485/F.%20Big%20Bridge.cpp>) | AC | contest | 2026-11-21 | 內容與 AtCoder/Beginner Contest 486/F. Increasing Diversity 相同 |
 | [G. Similar Adjacent Subarrays (Unsolved)](<AtCoder/Beginner%20Contest%20485/G.%20Similar%20Adjacent%20Subarrays%20(Unsolved).cpp>) | 未解 | contest | 2026-11-21 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 485/E. Colorful Route、AtCoder/Beginner Contest 486/G. Automaton Testing 相同 |
 
+
 ## AtCoder/Beginner Contest 486
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -352,6 +391,7 @@
 | [F. Increasing Diversity (Unsolved)](<AtCoder/Beginner%20Contest%20486/F.%20Increasing%20Diversity%20(Unsolved).cpp>) | 未解 | contest | 2026-12-02 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 485/F. Big Bridge 相同 |
 | [G. Automaton Testing (Unsolved)](<AtCoder/Beginner%20Contest%20486/G.%20Automaton%20Testing%20(Unsolved).cpp>) | 未解 | contest | 2026-12-02 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 485/E. Colorful Route、AtCoder/Beginner Contest 485/G. Similar Adjacent Subarrays 相同 |
 
+
 ## AtCoder/Weekday Contest 0135
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -361,6 +401,7 @@
 | [C. Adventure of Collecting Gems (Unsolved)](<AtCoder/Weekday%20Contest%200135/C.%20Adventure%20of%20Collecting%20Gems%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 |  |
 | [D. Speaker Placement](<AtCoder/Weekday%20Contest%200135/D.%20Speaker%20Placement.cpp>) | 賽後 AC | contest | 2026-09-04 |  |
 
+
 ## Codeforces
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -368,6 +409,7 @@
 | [1631C. And Matching](<Codeforces/1631C.%20And%20Matching.cpp>) |  | day-196 | 2026-04-22 |  |
 | [1975E. Chain Queries](<Codeforces/1975E.%20Chain%20Queries.cpp>) |  | day-231 | 2026-11-10 |  |
 | [2182D. Christmas Tree Decoration](<Codeforces/2182D.%20Christmas%20Tree%20Decoration.cpp>) |  | day-234 | 2026-12-02 |  |
+
 
 ## Codeforces/Codeforces Round 1134 (Div. 4)
 
@@ -378,6 +420,7 @@
 | [C. Books on a Shelf](<Codeforces/Codeforces%20Round%201134%20(Div.%204)/C.%20Books%20on%20a%20Shelf.cpp>) | AC | contest | 2026-11-21 |  |
 | [G1 G2. Lakeside Trail](<Codeforces/Codeforces%20Round%201134%20(Div.%204)/G1%20G2.%20Lakeside%20Trail.cpp>) | AC | contest | 2026-11-21 | 同一份程式通過 Easy／Hard Version |
 
+
 ## Codeforces/Codeforces Round 513 by Barcelona Bootcamp (rated, Div. 1 + Div. 2)
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -386,6 +429,7 @@
 | [B. Maximum Sum of Digits](<Codeforces/Codeforces%20Round%20513%20by%20Barcelona%20Bootcamp%20(rated,%20Div.%201%20+%20Div.%202)/B.%20Maximum%20Sum%20of%20Digits.cpp>) | AC | contest | 2026-11-08 |  |
 | [C. Maximum Subrectangle](<Codeforces/Codeforces%20Round%20513%20by%20Barcelona%20Bootcamp%20(rated,%20Div.%201%20+%20Div.%202)/C.%20Maximum%20Subrectangle.cpp>) | 賽後 AC | contest | 2026-11-08 |  |
 | [E. Sergey and Subway](<Codeforces/Codeforces%20Round%20513%20by%20Barcelona%20Bootcamp%20(rated,%20Div.%201%20+%20Div.%202)/E.%20Sergey%20and%20Subway.cpp>) | 賽後 AC | contest | 2026-11-08 |  |
+
 
 ## CSES
 
@@ -420,6 +464,7 @@
 | [1648. Dynamic Range Sum Queries (day-206)](<CSES/1648.%20Dynamic%20Range%20Sum%20Queries%20(day-206).cpp>) |  | day-206 | 2026-05-03 |  |
 | [1650. Range Xor Queries](<CSES/1650.%20Range%20Xor%20Queries.cpp>) |  | day-47 | 2026-04-12 |  |
 | [1671. Shortest Routes I](<CSES/1671.%20Shortest%20Routes%20I.cpp>) |  | day-230 | 2026-11-08 |  |
+| [1676. Road Construction](<CSES/1676.%20Road%20Construction.cpp>) |  |  | 2026-12-27 |  |
 | [1679. Course Schedule](<CSES/1679.%20Course%20Schedule.cpp>) |  | day-153 | 2026-04-12 |  |
 | [1688. Company Queries II](<CSES/1688.%20Company%20Queries%20II.cpp>) |  | day-236 | 2026-12-17 |  |
 | [1733. Finding Periods](<CSES/1733.%20Finding%20Periods.cpp>) |  | day-57 | 2026-04-12 |  |
@@ -429,8 +474,34 @@
 | [1753. String Matching (day-36)](<CSES/1753.%20String%20Matching%20(day-36).cpp>) |  | day-36 | 2026-04-12 |  |
 | [1753. String Matching (day-57)](<CSES/1753.%20String%20Matching%20(day-57).cpp>) |  | day-57 | 2026-04-12 |  |
 | [1754. Coin Piles](<CSES/1754.%20Coin%20Piles.cpp>) |  | day-37 | 2026-04-12 |  |
+| [2101. New Roads Queries](<CSES/2101.%20New%20Roads%20Queries.cpp>) |  |  | 2026-12-27 |  |
 | [2190. Line Segment Intersection](<CSES/2190.%20Line%20Segment%20Intersection.cpp>) |  | day-211 | 2026-05-10 |  |
 | [2413. Counting Towers](<CSES/2413.%20Counting%20Towers.cpp>) |  | day-235 | 2026-12-02 |  |
+
+
+## HPE CodeWars/2026
+
+| 題目 | 結果 | 來源 | 最後更新 | 備註 |
+|---|---|---|---|---|
+| [A](<HPE%20CodeWars/2026/A.py>) |  |  | 2026-12-27 |  |
+| [B](<HPE%20CodeWars/2026/B.cpp>) |  |  | 2026-12-27 |  |
+| [C](<HPE%20CodeWars/2026/C.py>) |  |  | 2026-12-27 |  |
+| [D](<HPE%20CodeWars/2026/D.py>) |  |  | 2026-12-27 |  |
+| [E](<HPE%20CodeWars/2026/E.cpp>) |  |  | 2026-12-27 |  |
+| [F](<HPE%20CodeWars/2026/F.py>) |  |  | 2026-12-27 |  |
+| [G](<HPE%20CodeWars/2026/G.py>) |  |  | 2026-12-27 |  |
+| [H](<HPE%20CodeWars/2026/H.py>) |  |  | 2026-12-27 |  |
+| [I](<HPE%20CodeWars/2026/I.cpp>) |  |  | 2026-12-27 |  |
+| [J](<HPE%20CodeWars/2026/J.cpp>) |  |  | 2026-12-27 |  |
+| [K (Unsolved)](<HPE%20CodeWars/2026/K%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+| [L](<HPE%20CodeWars/2026/L.cpp>) |  |  | 2026-12-27 |  |
+| [M (Unsolved)](<HPE%20CodeWars/2026/M%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+| [N](<HPE%20CodeWars/2026/N.cpp>) |  |  | 2026-12-27 |  |
+| [O](<HPE%20CodeWars/2026/O.py>) |  |  | 2026-12-27 |  |
+| [P (Unsolved)](<HPE%20CodeWars/2026/P%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+| [Q](<HPE%20CodeWars/2026/Q.py>) |  |  | 2026-12-27 |  |
+| [R (Unsolved)](<HPE%20CodeWars/2026/R%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+
 
 ## ICPC/2026 Asia Yunlin Regional
 
@@ -438,11 +509,13 @@
 |---|---|---|---|---|
 | [F. Find the Pilgrimage Route](<ICPC/2026%20Asia%20Yunlin%20Regional/F.%20Find%20the%20Pilgrimage%20Route.cpp>) |  | day-236 | 2026-12-17 |  |
 
+
 ## LibreOJ
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
 | [2185.【SDOI2015】约数个数和](<LibreOJ/2185.【SDOI2015】约数个数和.cpp>) |  | day-74 | 2026-04-12 |  |
+
 
 ## Luogu
 
@@ -459,8 +532,10 @@
 | [P2580. 于是他错误的点名开始了](<Luogu/P2580.%20于是他错误的点名开始了.cpp>) |  | day-36 | 2026-04-12 |  |
 | [P2742.【模板】二维凸包 ／ [USACO5.1] 圈奶牛Fencing the Cows](<Luogu/P2742.【模板】二维凸包%20／%20[USACO5.1]%20圈奶牛Fencing%20the%20Cows.cpp>) |  | day-210 | 2026-05-08 |  |
 | [P2906.【USACO08OPEN】Cow Neighborhoods G](<Luogu/P2906.【USACO08OPEN】Cow%20Neighborhoods%20G.cpp>) |  | day-174 | 2026-04-12 |  |
+| [P3258. [JLOI2014] 松鼠的新家](<Luogu/P3258.%20[JLOI2014]%20松鼠的新家.cpp>) |  |  | 2026-12-27 |  |
 | [P3372.【模板】线段树 1](<Luogu/P3372.【模板】线段树%201.cpp>) |  | day-204 | 2026-04-30 |  |
 | [P3376.【模板】网络最大流](<Luogu/P3376.【模板】网络最大流.cpp>) |  | day-208 | 2026-05-06 |  |
+| [P3379. 【模板】最近公共祖先（LCA）](<Luogu/P3379.%20【模板】最近公共祖先（LCA）.cpp>) |  |  | 2026-12-27 |  |
 | [P3381.【模板】最小费用最大流](<Luogu/P3381.【模板】最小费用最大流.cpp>) |  | day-212 | 2026-05-14 |  |
 | [P3958.【NOIP 2017 提高组】奶酪](<Luogu/P3958.【NOIP%202017%20提高组】奶酪.cpp>) |  | day-172 | 2026-04-12 |  |
 | [P3964.【TJOI2013】松鼠聚会](<Luogu/P3964.【TJOI2013】松鼠聚会.cpp>) |  | day-173 | 2026-04-12 |  |
@@ -472,6 +547,7 @@
 | [P12367.【蓝桥杯 2022 省 Python B】蜂巢](<Luogu/P12367.【蓝桥杯%202022%20省%20Python%20B】蜂巢.cpp>) |  | day-178 | 2026-04-12 |  |
 | [P15669.【ICPC 2024 Jakarta R】ICPC Square](<Luogu/P15669.【ICPC%202024%20Jakarta%20R】ICPC%20Square.cpp>) |  | day-225 | 2026-09-22 |  |
 
+
 ## NCPC/2026 Preliminary
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -482,6 +558,7 @@
 | [D. Campus Transfer](<NCPC/2026%20Preliminary/D.%20Campus%20Transfer.cpp>) | AC | contest | 2026-11-08 |  |
 | [E. Provinces of Ardenia (Unsolved)](<NCPC/2026%20Preliminary/E.%20Provinces%20of%20Ardenia%20(Unsolved).cpp>) | 未解 | contest | 2026-11-08 |  |
 | [F. Egg Delivery (Unsolved)](<NCPC/2026%20Preliminary/F.%20Egg%20Delivery%20(Unsolved).cpp>) | 未解 | contest | 2026-11-08 |  |
+
 
 ## NTOU/2025-11-08
 
@@ -495,6 +572,7 @@
 | [F. All Prime Day](<NTOU/2025-11-08/F.%20All%20Prime%20Day.cpp>) |  | contest | 2026-09-04 |  |
 | [G. Guan's Cat](<NTOU/2025-11-08/G.%20Guan's%20Cat.cpp>) |  | contest | 2026-09-04 |  |
 | [H. Find a Caterpillar as a Feature](<NTOU/2025-11-08/H.%20Find%20a%20Caterpillar%20as%20a%20Feature.cpp>) |  | contest | 2026-09-04 | 內容與 NTOU/2025-12-28/J. Skating 相同 |
+
 
 ## NTOU/2025-12-28
 
@@ -511,6 +589,23 @@
 | [I. Alluka Fallin Love](<NTOU/2025-12-28/I.%20Alluka%20Fallin%20Love.cpp>) | AC | contest | 2026-09-04 |  |
 | [J. Skating (Unsolved)](<NTOU/2025-12-28/J.%20Skating%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2025-11-08/H. Find a Caterpillar as a Feature 相同 |
 
+
+## NTOU/2026-05-24
+
+| 題目 | 結果 | 來源 | 最後更新 | 備註 |
+|---|---|---|---|---|
+| [A. Escape from the Bamboo Forest!](<NTOU/2026-05-24/A.%20Escape%20from%20the%20Bamboo%20Forest!.cpp>) |  |  | 2026-12-27 |  |
+| [B. Marathon (Unsolved)](<NTOU/2026-05-24/B.%20Marathon%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+| [C. Dynamic MEX with Intervals](<NTOU/2026-05-24/C.%20Dynamic%20MEX%20with%20Intervals.cpp>) |  |  | 2026-12-27 |  |
+| [D. Another Tree Quiz Problem (Unsolved)](<NTOU/2026-05-24/D.%20Another%20Tree%20Quiz%20Problem%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+| [E. Contest Tutorial](<NTOU/2026-05-24/E.%20Contest%20Tutorial.cpp>) |  |  | 2026-12-27 |  |
+| [F. NTOU Fruit Shop](<NTOU/2026-05-24/F.%20NTOU%20Fruit%20Shop.cpp>) |  |  | 2026-12-27 |  |
+| [G. Watermelon (Unsolved)](<NTOU/2026-05-24/G.%20Watermelon%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+| [H. Global Holidays (Unsolved)](<NTOU/2026-05-24/H.%20Global%20Holidays%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
+| [I. Treasure Hunt](<NTOU/2026-05-24/I.%20Treasure%20Hunt.cpp>) |  |  | 2026-12-27 |  |
+| [J. Wormhole Network](<NTOU/2026-05-24/J.%20Wormhole%20Network.cpp>) |  |  | 2026-12-27 |  |
+
+
 ## NTOU/2026-05-24 Ocean Cup
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -525,6 +620,7 @@
 | [H. Global Holidays (Unsolved)](<NTOU/2026-05-24%20Ocean%20Cup/H.%20Global%20Holidays%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2026-05-24 Ocean Cup/D. Another Tree Quiz Problem、NTOU/2026-05-24 Ocean Cup/G. Watermelon 相同 |
 | [I. Treasure Hunt](<NTOU/2026-05-24%20Ocean%20Cup/I.%20Treasure%20Hunt.cpp>) | AC | contest | 2026-09-04 |  |
 | [J. Wormhole Network](<NTOU/2026-05-24%20Ocean%20Cup/J.%20Wormhole%20Network.cpp>) | AC | contest | 2026-09-04 |  |
+
 
 ## UVa
 
@@ -655,8 +751,10 @@
 | [11951. Area](<UVa/11951.%20Area.cpp>) |  | day-46 | 2026-04-12 |  |
 | [12160. Unlock the Lock](<UVa/12160.%20Unlock%20the%20Lock.cpp>) |  | further | 2026-04-12 |  |
 | [12186. Another Crisis](<UVa/12186.%20Another%20Crisis.cpp>) |  | day-47 | 2026-04-12 |  |
+| [12238. Ants Colony](<UVa/12238.%20Ants%20Colony.cpp>) |  |  | 2026-12-27 |  |
 | [12783. Weak Links](<UVa/12783.%20Weak%20Links.cpp>) |  | day-63 | 2026-04-12 |  |
 | [13249. A Contest to Meet](<UVa/13249.%20A%20Contest%20to%20Meet.cpp>) |  | day-86 | 2026-04-12 |  |
+
 
 ## Zero Judge
 
@@ -813,6 +911,7 @@
 | [d750. 11321 - Sort! Sort!! and Sort!!!](<Zero%20Judge/d750.%2011321%20-%20Sort!%20Sort!!%20and%20Sort!!!.cpp>) |  | further | 2026-04-12 |  |
 | [d751. 10049 - Self-describing Sequence](<Zero%20Judge/d751.%2010049%20-%20Self-describing%20Sequence.cpp>) |  | day-214 | 2026-05-17 |  |
 | [d762. 10344 - 23 out of 5](<Zero%20Judge/d762.%2010344%20-%2023%20out%20of%205.cpp>) |  | day-102 | 2026-04-12 | 原檔名 UVa_10348 有誤 |
+| [d767. 血緣關係](<Zero%20Judge/d767.%20血緣關係.cpp>) |  |  | 2026-12-27 |  |
 | [d793. 00929 - Number Maze](<Zero%20Judge/d793.%2000929%20-%20Number%20Maze.cpp>) |  | day-28 | 2026-04-12 |  |
 | [d813. 10583 - Ubiquitous Religions](<Zero%20Judge/d813.%2010583%20-%20Ubiquitous%20Religions.cpp>) |  | day-109 | 2026-04-12 |  |
 | [d872. 過橋問題](<Zero%20Judge/d872.%20過橋問題.cpp>) |  | day-191 | 2026-04-17 |  |
