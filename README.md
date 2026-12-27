@@ -65,6 +65,10 @@ file_name:
 	Ex: NTOU_2025-11-08_pR_AF
 ```
 
+## 解題數統計
+
+在 repo 根目錄執行 `python3 count_solved.py`，會列出各個 Online Judge 與比賽的解出題數與未解題數。同一題的多份程式只算一題，檔名含 `(Unsolved)` 的不算解出。
+
 ## 編譯
 
 ```bash
