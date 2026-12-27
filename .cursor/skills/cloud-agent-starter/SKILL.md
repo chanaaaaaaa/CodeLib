@@ -9,7 +9,7 @@
 | 區塊 | 路徑 | 技術 | 本機「跑起來」的方式 |
 |------|------|------|----------------------|
 | Screeps 腳本 | `screeps/` | Node/CommonJS（實際在遊戲沙箱） | 語法檢查或 IDE；完整行為需 Screeps |
-| 競程／演練 C++ | `code/` | C++（單檔多數可獨立編譯） | `g++` 編譯後以 stdin 餵測資 |
+| 競程／演練 C++ | `Zero Judge/`、`UVa/`、`CSES/`、`AtCoder/` 等題庫資料夾 | C++（單檔多數可獨立編譯） | `g++` 編譯後以 stdin 餵測資 |
 | 社團 RSS／自動化 | `AutoUpdateStudentRssForCPS/` | Python、Selenium、CSV、靜態 HTML | `pip` + Chrome/ChromeDriver；腳本為互動式 |
 | 雜項 | `huge.html`、`README.md` | — | 依需求開啟瀏覽器或略過 |
 
@@ -42,11 +42,11 @@
 
 ---
 
-## 2. `code/`（C++ 題目／練習）
+## 2. 題庫資料夾（C++ 題目／練習）
 
 ### 要做什麼
 
-- 大量單檔或多檔目錄；檔名含空白（例如 `c074 uva441.cpp`）時，編譯請 **全程加引號**。
+- 題解依評測系統或比賽分資料夾，完整清單見根目錄 `INDEX.md`；檔名含空白與中文（例如 `Zero Judge/c074. 00441 - Lotto (day-15).cpp`）時，編譯請 **全程加引號**。
 - 無統一 Makefile；以單檔編譯為主。
 
 ### Cloud Agent 測試工作流程
@@ -54,7 +54,7 @@
 1. **編譯（範例）**
 
    ```bash
-   g++ -std=c++17 -O2 -Wall -Wextra -o /tmp/sol "code/day-15/c074 uva441.cpp"
+   g++ -std=c++17 -O2 -Wall -Wextra -o /tmp/sol "Zero Judge/c074. 00441 - Lotto (day-15).cpp"
    ```
 
 2. **執行與比對**  
@@ -122,7 +122,7 @@
 
 當你發現新的測試技巧、腳本參數、或固定工作流程時：
 
-1. **加在對應區塊**（`screeps` / `code` / `AutoUpdateStudentRssForCPS`），用簡短步驟條列，避免與過時敘述並存——優先**替換**錯誤段落。
+1. **加在對應區塊**（`screeps` / 題庫資料夾），用簡短步驟條列，避免與過時敘述並存——優先**替換**錯誤段落。
 2. **若新增全域工具**（例如 `package.json`、`pytest`、正式 feature flag 檔），在本檔開頭「專案區塊總覽」表新增一列，並在該目錄章節寫清楚安裝與一條「最小驗證命令」。
 3. **認證與祕密：** 只記「用什麼機制」（互動輸入、環境變數、祕密 store），不要貼真實 token。
 4. **與 PR 一併更新：** 若變更影響執行方式，同一 PR 內更新 `.cursor/skills/cloud-agent-starter/SKILL.md`，讓下一個 Agent 不會依舊文件踩坑。
