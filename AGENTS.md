@@ -8,16 +8,15 @@ This is a personal code library / competitive programming repository ("CodeLib")
 
 | Directory | Contents |
 |---|---|
-| `code/day-*/` | Competitive programming solutions in C++ (UVa, CSES, AtCoder, APCS) |
+| `Zero Judge/`, `UVa/`, `CSES/`, `Luogu/`, `LibreOJ/` | Single-problem solutions, named `<id>. <title>.cpp` (see `README.md` and `INDEX.md`) |
+| `AtCoder/`, `Codeforces/` | Contest solutions, one folder per contest |
+| `NTOU/`, `NCPC/`, `ICPC/`, `HPE CodeWars/` | On-site and online contest solutions, with problem PDFs and test data |
 | `AlgorithmLib/` | Classic algorithm implementations in C++ (Dijkstra, Kruskal, LIS, LCS, etc.) |
 | `screeps/` | JavaScript bot scripts for the Screeps game |
-| `AutoUpdateStudentRssForCPS/` | Python automation script (Selenium + Pandas) |
-| `2025-*-* 海大/` | Programming contest solutions |
 
 ### Development tools
 
 - **C++**: Compile individual `.cpp` files with `g++ -O2 -o output file.cpp`. No build system or Makefile exists.
-- **Python**: Dependencies in `AutoUpdateStudentRssForCPS/release/requirements_club_automation.txt`. Install with `pip3 install -r AutoUpdateStudentRssForCPS/release/requirements_club_automation.txt`.
 - **JavaScript (Screeps)**: No package manager needed. Scripts are deployed to the Screeps game server. Syntax-check with `node --check <file>.js`.
 
 ### Caveats
