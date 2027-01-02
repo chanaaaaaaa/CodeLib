@@ -422,7 +422,11 @@
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
-| [A](<AtCoder/Beginner%20Contest%20491/A.cpp>) |  |  | 2027-01-02 |  |
+| [A. Victor ](<AtCoder/Beginner%20Contest%20491/A.%20Victor%20.cpp>) |  |  | 2027-01-03 |  |
+| [B. Unique Auction](<AtCoder/Beginner%20Contest%20491/B.%20Unique%20Auction.cpp>) |  |  | 2027-01-03 |  |
+| [C. Base Anagrams](<AtCoder/Beginner%20Contest%20491/C.%20Base%20Anagrams.cpp>) |  |  | 2027-01-03 |  |
+| [D. Zabuton 2027](<AtCoder/Beginner%20Contest%20491/D.%20Zabuton%202027.cpp>) |  |  | 2027-01-03 |  |
+| [E. Counting Sheep](<AtCoder/Beginner%20Contest%20491/E.%20Counting%20Sheep.cpp>) |  |  | 2027-01-03 |  |
 
 
 ## AtCoder/Weekday Contest 0135
@@ -513,6 +517,7 @@
 | [2101. New Roads Queries](<CSES/2101.%20New%20Roads%20Queries.cpp>) |  |  | 2026-12-27 |  |
 | [2190. Line Segment Intersection](<CSES/2190.%20Line%20Segment%20Intersection.cpp>) |  | day-211 | 2026-05-10 |  |
 | [2413. Counting Towers](<CSES/2413.%20Counting%20Towers.cpp>) |  | day-235 | 2026-12-02 |  |
+| [3407. MST Edge Check](<CSES/3407.%20MST%20Edge%20Check.cpp>) |  |  | 2027-01-03 |  |
 
 
 ## HPE CodeWars/2026
