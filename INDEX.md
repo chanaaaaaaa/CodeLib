@@ -864,6 +864,7 @@
 | [c462. apcs 交錯字串 (Alternating Strings)](<Zero%20Judge/c462.%20apcs%20交錯字串%20(Alternating%20Strings).cpp>) |  | further | 2026-04-12 |  |
 | [c463. apcs 樹狀圖分析 (Tree Analyses)](<Zero%20Judge/c463.%20apcs%20樹狀圖分析%20(Tree%20Analyses).cpp>) |  | further | 2026-04-12 |  |
 | [c471. apcs 物品堆疊 (Stacking)](<Zero%20Judge/c471.%20apcs%20物品堆疊%20(Stacking).cpp>) |  | further | 2026-04-12 |  |
+| [c495. 四、次小生成樹(SBMST)](<Zero%20Judge/c495.%20四、次小生成樹(SBMST).cpp>) |  |  | 2027-01-02 |  |
 | [c575. APCS 2017-0304-4基地台](<Zero%20Judge/c575.%20APCS%202017-0304-4基地台.cpp>) |  | further | 2026-04-12 |  |
 | [c708. 11538 - Chess Queen](<Zero%20Judge/c708.%2011538%20-%20Chess%20Queen.cpp>) |  | day-133 | 2026-04-12 |  |
 | [c813. 11332 - Summing Digits](<Zero%20Judge/c813.%2011332%20-%20Summing%20Digits.cpp>) |  | further | 2026-04-12 |  |
