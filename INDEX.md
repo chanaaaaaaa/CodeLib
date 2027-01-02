@@ -78,17 +78,11 @@
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
-| [A](<AtCoder/Beginner%20Contest%20228/A.cpp>) |  |  | 2026-12-30 |  |
 | [A. On and Off](<AtCoder/Beginner%20Contest%20228/A.%20On%20and%20Off.cpp>) |  |  | 2027-01-02 |  |
-| [B](<AtCoder/Beginner%20Contest%20228/B.cpp>) |  |  | 2026-12-30 |  |
 | [B. Takahashi's Secret](<AtCoder/Beginner%20Contest%20228/B.%20Takahashi's%20Secret.cpp>) |  |  | 2027-01-02 |  |
-| [C](<AtCoder/Beginner%20Contest%20228/C.cpp>) |  |  | 2026-12-30 |  |
 | [C. Final Day](<AtCoder/Beginner%20Contest%20228/C.%20Final%20Day.cpp>) |  |  | 2027-01-02 |  |
-| [D](<AtCoder/Beginner%20Contest%20228/D.cpp>) |  |  | 2026-12-30 |  |
 | [D. Linear Probing](<AtCoder/Beginner%20Contest%20228/D.%20Linear%20Probing.cpp>) |  |  | 2027-01-02 |  |
-| [E](<AtCoder/Beginner%20Contest%20228/E.cpp>) |  |  | 2026-12-30 |  |
 | [E. Integer Sequence Fair](<AtCoder/Beginner%20Contest%20228/E.%20Integer%20Sequence%20Fair.cpp>) |  |  | 2027-01-02 |  |
-| [F](<AtCoder/Beginner%20Contest%20228/F.cpp>) |  |  | 2026-12-30 |  |
 | [F. Stamp Game](<AtCoder/Beginner%20Contest%20228/F.%20Stamp%20Game.cpp>) |  |  | 2027-01-02 |  |
 
 
@@ -424,6 +418,13 @@
 | [G. Automaton Testing (Unsolved)](<AtCoder/Beginner%20Contest%20486/G.%20Automaton%20Testing%20(Unsolved).cpp>) | 未解 | contest | 2026-12-02 | 內容是其他題的複製檔；內容與 AtCoder/Beginner Contest 485/E. Colorful Route、AtCoder/Beginner Contest 485/G. Similar Adjacent Subarrays 相同 |
 
 
+## AtCoder/Beginner Contest 491
+
+| 題目 | 結果 | 來源 | 最後更新 | 備註 |
+|---|---|---|---|---|
+| [A](<AtCoder/Beginner%20Contest%20491/A.cpp>) |  |  | 2027-01-02 |  |
+
+
 ## AtCoder/Weekday Contest 0135
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -629,32 +630,16 @@
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
-| [A. Escape from the Bamboo Forest!](<NTOU/2026-05-24/A.%20Escape%20from%20the%20Bamboo%20Forest!.cpp>) |  |  | 2026-12-27 |  |
-| [B. Marathon (Unsolved)](<NTOU/2026-05-24/B.%20Marathon%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
-| [C. Dynamic MEX with Intervals](<NTOU/2026-05-24/C.%20Dynamic%20MEX%20with%20Intervals.cpp>) |  |  | 2026-12-27 |  |
-| [D. Another Tree Quiz Problem (Unsolved)](<NTOU/2026-05-24/D.%20Another%20Tree%20Quiz%20Problem%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
-| [E. Contest Tutorial](<NTOU/2026-05-24/E.%20Contest%20Tutorial.cpp>) |  |  | 2026-12-27 |  |
-| [F. NTOU Fruit Shop](<NTOU/2026-05-24/F.%20NTOU%20Fruit%20Shop.cpp>) |  |  | 2026-12-27 |  |
-| [G. Watermelon (Unsolved)](<NTOU/2026-05-24/G.%20Watermelon%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
-| [H. Global Holidays (Unsolved)](<NTOU/2026-05-24/H.%20Global%20Holidays%20(Unsolved).cpp>) | 未解 |  | 2026-12-27 |  |
-| [I. Treasure Hunt](<NTOU/2026-05-24/I.%20Treasure%20Hunt.cpp>) |  |  | 2026-12-27 |  |
-| [J. Wormhole Network](<NTOU/2026-05-24/J.%20Wormhole%20Network.cpp>) |  |  | 2026-12-27 |  |
-
-
-## NTOU/2026-05-24 Ocean Cup
-
-| 題目 | 結果 | 來源 | 最後更新 | 備註 |
-|---|---|---|---|---|
-| [A. Escape from the Bamboo Forest!](<NTOU/2026-05-24%20Ocean%20Cup/A.%20Escape%20from%20the%20Bamboo%20Forest!.cpp>) | AC | contest | 2026-09-04 |  |
-| [B. Marathon (Unsolved)](<NTOU/2026-05-24%20Ocean%20Cup/B.%20Marathon%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 |  |
-| [C. Dynamic MEX with Intervals](<NTOU/2026-05-24%20Ocean%20Cup/C.%20Dynamic%20MEX%20with%20Intervals.cpp>) | AC | contest | 2026-09-04 |  |
-| [D. Another Tree Quiz Problem (Unsolved)](<NTOU/2026-05-24%20Ocean%20Cup/D.%20Another%20Tree%20Quiz%20Problem%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2026-05-24 Ocean Cup/G. Watermelon、NTOU/2026-05-24 Ocean Cup/H. Global Holidays 相同 |
-| [E. Contest Tutorial](<NTOU/2026-05-24%20Ocean%20Cup/E.%20Contest%20Tutorial.cpp>) | AC | contest | 2026-09-04 |  |
-| [F. NTOU Fruit Shop](<NTOU/2026-05-24%20Ocean%20Cup/F.%20NTOU%20Fruit%20Shop.cpp>) | AC | contest | 2026-09-04 |  |
-| [G. Watermelon (Unsolved)](<NTOU/2026-05-24%20Ocean%20Cup/G.%20Watermelon%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2026-05-24 Ocean Cup/D. Another Tree Quiz Problem、NTOU/2026-05-24 Ocean Cup/H. Global Holidays 相同 |
-| [H. Global Holidays (Unsolved)](<NTOU/2026-05-24%20Ocean%20Cup/H.%20Global%20Holidays%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2026-05-24 Ocean Cup/D. Another Tree Quiz Problem、NTOU/2026-05-24 Ocean Cup/G. Watermelon 相同 |
-| [I. Treasure Hunt](<NTOU/2026-05-24%20Ocean%20Cup/I.%20Treasure%20Hunt.cpp>) | AC | contest | 2026-09-04 |  |
-| [J. Wormhole Network](<NTOU/2026-05-24%20Ocean%20Cup/J.%20Wormhole%20Network.cpp>) | AC | contest | 2026-09-04 |  |
+| [A. Escape from the Bamboo Forest!](<NTOU/2026-05-24/A.%20Escape%20from%20the%20Bamboo%20Forest!.cpp>) | AC | contest | 2026-09-04 |  |
+| [B. Marathon (Unsolved)](<NTOU/2026-05-24/B.%20Marathon%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 |  |
+| [C. Dynamic MEX with Intervals](<NTOU/2026-05-24/C.%20Dynamic%20MEX%20with%20Intervals.cpp>) | AC | contest | 2026-09-04 |  |
+| [D. Another Tree Quiz Problem (Unsolved)](<NTOU/2026-05-24/D.%20Another%20Tree%20Quiz%20Problem%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2026-05-24/G. Watermelon、NTOU/2026-05-24/H. Global Holidays 相同 |
+| [E. Contest Tutorial](<NTOU/2026-05-24/E.%20Contest%20Tutorial.cpp>) | AC | contest | 2026-09-04 |  |
+| [F. NTOU Fruit Shop](<NTOU/2026-05-24/F.%20NTOU%20Fruit%20Shop.cpp>) | AC | contest | 2026-09-04 |  |
+| [G. Watermelon (Unsolved)](<NTOU/2026-05-24/G.%20Watermelon%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2026-05-24/D. Another Tree Quiz Problem、NTOU/2026-05-24/H. Global Holidays 相同 |
+| [H. Global Holidays (Unsolved)](<NTOU/2026-05-24/H.%20Global%20Holidays%20(Unsolved).cpp>) | 未解 | contest | 2026-09-04 | 內容是其他題的複製檔；內容與 NTOU/2026-05-24/D. Another Tree Quiz Problem、NTOU/2026-05-24/G. Watermelon 相同 |
+| [I. Treasure Hunt](<NTOU/2026-05-24/I.%20Treasure%20Hunt.cpp>) | AC | contest | 2026-09-04 |  |
+| [J. Wormhole Network](<NTOU/2026-05-24/J.%20Wormhole%20Network.cpp>) | AC | contest | 2026-09-04 |  |
 
 
 ## UVa
