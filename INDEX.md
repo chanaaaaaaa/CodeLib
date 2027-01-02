@@ -10,6 +10,13 @@
 | [C. Attention](<AtCoder/Beginner%20Contest%20098/C.%20Attention.cpp>) |  | day-47 | 2026-04-12 |  |
 
 
+## AtCoder/Beginner Contest 138
+
+| 題目 | 結果 | 來源 | 最後更新 | 備註 |
+|---|---|---|---|---|
+| [D. Ki](<AtCoder/Beginner%20Contest%20138/D.%20Ki.cpp>) |  |  | 2027-01-02 |  |
+
+
 ## AtCoder/Beginner Contest 159
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -53,6 +60,13 @@
 | [E. Digit Products](<AtCoder/Beginner%20Contest%20208/E.%20Digit%20Products.cpp>) |  | day-165 | 2026-04-12 |  |
 
 
+## AtCoder/Beginner Contest 209
+
+| 題目 | 結果 | 來源 | 最後更新 | 備註 |
+|---|---|---|---|---|
+| [D. Collision](<AtCoder/Beginner%20Contest%20209/D.%20Collision.cpp>) |  |  | 2027-01-02 |  |
+
+
 ## AtCoder/Beginner Contest 212
 
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
@@ -65,11 +79,17 @@
 | 題目 | 結果 | 來源 | 最後更新 | 備註 |
 |---|---|---|---|---|
 | [A](<AtCoder/Beginner%20Contest%20228/A.cpp>) |  |  | 2026-12-30 |  |
+| [A. On and Off](<AtCoder/Beginner%20Contest%20228/A.%20On%20and%20Off.cpp>) |  |  | 2027-01-02 |  |
 | [B](<AtCoder/Beginner%20Contest%20228/B.cpp>) |  |  | 2026-12-30 |  |
+| [B. Takahashi's Secret](<AtCoder/Beginner%20Contest%20228/B.%20Takahashi's%20Secret.cpp>) |  |  | 2027-01-02 |  |
 | [C](<AtCoder/Beginner%20Contest%20228/C.cpp>) |  |  | 2026-12-30 |  |
+| [C. Final Day](<AtCoder/Beginner%20Contest%20228/C.%20Final%20Day.cpp>) |  |  | 2027-01-02 |  |
 | [D](<AtCoder/Beginner%20Contest%20228/D.cpp>) |  |  | 2026-12-30 |  |
+| [D. Linear Probing](<AtCoder/Beginner%20Contest%20228/D.%20Linear%20Probing.cpp>) |  |  | 2027-01-02 |  |
 | [E](<AtCoder/Beginner%20Contest%20228/E.cpp>) |  |  | 2026-12-30 |  |
+| [E. Integer Sequence Fair](<AtCoder/Beginner%20Contest%20228/E.%20Integer%20Sequence%20Fair.cpp>) |  |  | 2027-01-02 |  |
 | [F](<AtCoder/Beginner%20Contest%20228/F.cpp>) |  |  | 2026-12-30 |  |
+| [F. Stamp Game](<AtCoder/Beginner%20Contest%20228/F.%20Stamp%20Game.cpp>) |  |  | 2027-01-02 |  |
 
 
 ## AtCoder/Beginner Contest 267
@@ -455,6 +475,8 @@
 | [1085. Array Division](<CSES/1085.%20Array%20Division.cpp>) |  | day-9 | 2026-04-12 |  |
 | [1090. Ferris Wheel](<CSES/1090.%20Ferris%20Wheel.cpp>) |  | day-37 | 2026-04-12 |  |
 | [1131. Tree Diameter](<CSES/1131.%20Tree%20Diameter.cpp>) |  | day-158 | 2026-04-12 |  |
+| [1135. Distance Queries copy](<CSES/1135.%20Distance%20Queries%20copy.cpp>) |  |  | 2027-01-02 |  |
+| [1136. Counting Paths](<CSES/1136.%20Counting%20Paths.cpp>) |  |  | 2027-01-02 |  |
 | [1140. Projects](<CSES/1140.%20Projects.cpp>) |  | day-39 | 2026-04-12 |  |
 | [1158. Book Shop](<CSES/1158.%20Book%20Shop.cpp>) |  | day-235 | 2026-12-02 |  |
 | [1619. Restaurant Customers](<CSES/1619.%20Restaurant%20Customers.cpp>) |  | day-38 | 2026-04-12 |  |
